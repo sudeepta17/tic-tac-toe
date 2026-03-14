@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: lab(65.78% -26.11 -16.84);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 5rem;
+    color: lab(27.09% 54.71 -74.34);
+}
+
+.container {
+    height: auto;
+    width: auto;
+    border-radius: 30px;
+    padding: 20px;
+
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: oklch(39.451% 0.21967 268.322);
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 10px hwb(140 11% 19% / 0.1);
+    font-size: 8vmin;
+    color: lch(82.73% 86.62 117.3);
+    cursor: pointer;
+
+}
+
+#reset-btn {
+    padding: 1rem;
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    background-color: lab(27.09% 54.71 -74.34);
+    color: white;
+    cursor: pointer;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 10px hwb(140 11% 19% / 0.1);
+}
+
+#new-btn {
+    padding: 1rem;
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    background-color: lch(41.94% 68.1 344.19);
+    color: white;
+    cursor: pointer;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 10px hwb(140 11% 19% / 0.1);
+}
+
+#msg {
+    font-size: 1.25rem;
+    color: #8c3ed4;
+    cursor: pointer;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 10px hwb(140 11% 19% / 0.1);
+}
+
+.msg-container {
+    position: absolute;
+    top: 5vh;
+    left: 50%;
+    transform: translateX(-50%);
+    height: auto;
+    width: auto;
+    padding: 10px 20px;
+    background-color: oklab(77.704% 0.14222 -0.07606);
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 10px hwb(140 11% 19% / 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hide {
+    display: none;
+}
